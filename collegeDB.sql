@@ -1,0 +1,15 @@
+CREATE DATABASE classDB;
+USE classDB;
+CREATE TABLE student_info(student_id INT PRIMARY KEY,student_name varchar(50),course_name varchar(60),city VARCHAR(70));
+CREATE TABLE course(course_code INT PRIMARY KEY,title VARCHAR(80),HOD VARCHAR(90));
+SELECT * FROM student_info;
+SELECT *FROM course;
+INSERT INTO student_info VALUES(28009,"Jagdish","ACT","Chh.sambhaji nagar");
+INSERT INTO course VALUES(11928,"B.Tech","sumeraalimam");
+SELECT * FROM student_info;
+SELECT * FROM course;
+ALTER TABLE student_info ADD COLUMN phone_number varchar(50), ADD COLUMN Email_Address VARCHAR(150);
+SELECT * FROM student_info;
+ALTER TABLE course RENAME COLUMN Title TO course_name;
+DESCRIBE student_info;
+DESCRIBE course;
